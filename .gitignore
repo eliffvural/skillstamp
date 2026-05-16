@@ -1,0 +1,14 @@
+# Rust's output directory
+target
+
+# Local settings
+.soroban
+.stellar
+
+# Node output
+node_modules
+dist
+.env
+npm-debug.log*
+!frontend/packages/skillstamp/dist/
+!frontend/packages/skillstamp/dist/**
