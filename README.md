@@ -4,7 +4,7 @@
 
 - SkillStamp
 
-## Who Are You?
+## About Me
 
 - name: Suna
 - Builder focused on Stellar and Soroban smart contract development
@@ -34,21 +34,7 @@ GDZ3G4V5YVB2766LUXAXBUVOMWSXP552FWTKSIOA7DVIH2YST3NDPG6G
 
 SkillStamp aims to make learning achievements easy to prove and easy to share. Many people complete workshops, tutorials, and hackathon tasks, but their progress is often lost in private forms or screenshots. SkillStamp turns those achievements into simple wallet-based records. A learner can collect stamps over time and show real participation across communities. This can help educators, hackathon organizers, and builder groups recognize progress without complex certificate systems. The long-term vision is to create a lightweight skill reputation layer for the Stellar ecosystem.
 
-## ChatGPT Prompt 1
-
-Write me a project description, in less than 150 simple, straightforward words, for the following blockchain project details to be implemented on Stellar Blockchain. Describe a complete project:
-
-SkillStamp is a Stellar Soroban project for issuing on-chain skill certificates. A trusted issuer wallet can give unique skill stamps to learner wallets after they complete a workshop, task, or hackathon challenge. The smart contract stores whether a wallet owns a specific skill stamp, how many stamps each wallet has, and the total number of stamps issued. The frontend is built with React, TypeScript, and Vite. Users connect Freighter, view their account information, check their stamp count, and see whether they own selected skills. The backend uses Node.js and Express to read account data from Stellar Horizon Testnet.
-
-## ChatGPT Prompt 2
-
-Now, also write a vision statement, in 100 simple, straightforward words, for this project. Talk about how this project can create a big impact. Here are my notes:
-
-SkillStamp can create impact by making learning and contribution records portable. Instead of certificates staying in emails, forms, or private platforms, learners can receive simple blockchain-based skill stamps in their wallets. This helps communities reward progress, verify participation, and encourage people to keep building. It can support hackathons, bootcamps, meetups, and online education programs. Because it uses Stellar and Soroban, the experience can be fast, low-cost, and beginner friendly. SkillStamp can become a small but useful reputation layer for people entering Web3.
-
-## ChatGPT Prompt 3
-
-Now, write me a software development plan for this project. Please mainly focus on the smart contract functions, variables, features to be developed. Then, mention the front-end development as well. It should have less than 6 steps in total. Final step can be deployment.
+## Development Plan
 
 1. Create the Soroban smart contract with storage keys for the issuer admin, each user skill stamp, each user stamp count, and total issued stamps.
 2. Add `initialize(admin)` to set the issuer wallet once and require admin authorization.
@@ -57,15 +43,9 @@ Now, write me a software development plan for this project. Please mainly focus 
 5. Build the React frontend with Freighter wallet connection, account details, stamp count, skill lookup, and issuer-only stamp creation form. Add an Express backend for Horizon account data.
 6. Test, build, generate TypeScript bindings, deploy the contract to Stellar Testnet, initialize the issuer, and connect the deployed contract ID to the frontend.
 
-## ChatGPT Prompt 4
+## Personal Story
 
-Now, write a personal story summary in less than 100 words. Here are my notes:
-
-I built SkillStamp to understand how blockchain can represent learning progress. I wanted to go beyond a simple counter contract and create something that feels useful for workshops and hackathons. This project helped me connect Rust smart contracts, Freighter wallet signatures, Horizon account data, and a React frontend. It also showed me how an issuer-based contract can create trusted records for other wallets. SkillStamp is a small project, but it helped me learn how to design a complete Stellar dApp from zero.
-
-## ChatGPT Prompt 5
-
-Can you also write a draft GitHub README on how to install the project?
+I built SkillStamp to understand how blockchain can represent learning progress. I wanted to go beyond a simple counter contract and create something that feels useful for workshops and hackathons. This project helped me connect Rust smart contracts, Freighter wallet signatures, Horizon account data, and a React frontend. It also showed me how an issuer-based contract can create trusted records for other wallets.
 
 ## Installation
 
@@ -175,15 +155,12 @@ get_admin() -> Address
 - Freighter API
 - Stellar Horizon Testnet
 
-## ImgCreator Prompt
+## Visual Concept
 
-futuristic happy digital painting with a robot owl mascot hero in a bright futuristic learning city, stamping digital certificates, creating abundance, exploring new frontiers, glowing skill badges, optimistic blockchain atmosphere, vibrant colors
-
-## Visual
-
-- mascot: robot owl
-- setting: learning city
-- physical keywords: stamping digital certificates, creating abundance, new frontiers
+- Mascot: robot owl
+- Setting: bright futuristic learning city
+- Physical keywords: stamping digital certificates, creating abundance, exploring new frontiers
+- Art direction: futuristic happy digital painting with glowing skill badges, optimistic blockchain atmosphere, friendly technology, and vibrant colors
 
 ## Useful Links
 
